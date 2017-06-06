@@ -1,8 +1,10 @@
 # IBD x IBT simulation
 
-### _In collaboration with Dr. Arthur Weis, University of Toronto_
+### In collaboration with Dr. Arthur Weis, University of Toronto
 
-![](http://github.com/madelineapeters/stunning-figures/cube.png)
+![](https://github.com/madelineapeters/stunning-figures/blob/master/flowering_day_gif.gif)
+
+_Distance for mating between individuals in a population can be considered both geographically and temporally if individuals are variable in their reproductive schedules._
 
 ## Context 
 The timing of key life history events, such as migration, breeding and flowering, can greatly influence the mating structure of a population. Considering a flowering plant population whose individuals are genetically variable in flowering time, the composition of the mating pool for a given individual will not only depend on the frequency of each genotypic class in the population but also the flowering schedule of each class. Assuming high heritability for flowering time, we can expect the phenotypic correlation between mates, i.e., the degree of temporal assortment, to increase as genotypic flowering schedules become increasingly disparate. Conversely, as flowering schedules converge or as a particular genotypic class becomes increasingly common in the population, we can expect the degree of assortment to decrease.
