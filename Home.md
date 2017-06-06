@@ -28,4 +28,11 @@ A number of parameters can be chosen for a particular parameter set, including p
 Current runs explore the effects of distance, IBD alone vs. IBD and IBT, flowering time variance and torus vs. non-torus. Future runs will include fitness and mutation.
 
 ### Statistics
-_Coming soon._
+Because we can consider distance between individuals on three axes (x, y and flowering time), spatial autocorrelation tests can be run for neutral loci either in two dimensions or three.
+
+1. 2D Mantel for neutral loci
+2. 2D Mantel for flowering day
+3. 3D Mantel for neutral loci
+4. Pairwise Fst between individuals based on neutral loci
+5. Allele variance at neutral loci
+6. Allele frequency deviation from 0.5 for neutral loci
