@@ -27,5 +27,5 @@ A number of parameters can be chosen for a particular parameter set, including p
 
 Current runs explore the effects of distance, IBD alone vs. IBD and IBT, flowering time variance and torus vs. non-torus. Future runs will include fitness and mutation.
 
-### Stats
+### Statistics
 _Coming soon._
