@@ -1,4 +1,6 @@
-![](http://github.com/madelineapeters/stunning-figures/heatmapex.png)
+![](http://github.com/madelineapeters/stunning-figures/Heatmapex.png)
+
+![](http://github.com/madelineapeters/stunning-figures/Heatmap.png)
 
 We are modelling a sexually-reproducing flowering plant population over 500 generations. Currently, 15 loci are recorded for each individual: five loci controlling flowering time and ten unlinked, neutral loci. A parental population is established by randomly assigning flowering time alleles and neutral alleles to  parental plants. Positions in space are then randomly assigned. Prior to reproduction, a mating probability matrix is produced using both distance and flowering schedules. Offspring populations were produced using mating probabilities and Mendelian inheritance. 
 
